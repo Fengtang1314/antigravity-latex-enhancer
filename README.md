@@ -31,13 +31,13 @@
 
 ## 🚀 极速安装（免 `sudo`）
 
-> **前置要求**：macOS + Node.js `>= 22`（客户端需为 Antigravity Desktop `2.33+`，已验证兼容 `2.34.0` 自动升级）。
+> **前置要求**：macOS + Node.js `>= 22.12.0`（客户端需为 Antigravity Desktop `2.33+`，已验证兼容 `2.34.0` 自动升级）。
 
 ### 方式一：下载发行包双击安装（推荐）
 
 1. 前往 **[Releases 页面](https://github.com/Fengtang1314/antigravity-latex-enhancer/releases/latest)** 下载 `antigravity-latex-enhancer-v3.0.0.zip` 并解压；
 2. 双击运行 **`双击安装公式增强.command`**（全程用户态运行，**无需输入开机密码**）；
-3. 安装完成后，Antigravity 会自动拉起 Sidecar 并动态生效（若尚未激活，重启一次客户端即可）。
+3. 安装脚本会显示状态摘要。若提示缺少本地调试端口，请参照下文**关于调试端口**的说明启动客户端，普通重启不会开启该端口。若端口已可用但 Sidecar 尚未启动，可沿用原启动方式重启客户端。
 
 > 若从浏览器下载的 `.command` 触发 macOS Gatekeeper 提示，右键点击脚本选择 **“打开”** 即可。
 
